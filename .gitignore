@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+service_account.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# OS / IDE / logs / media
+*.log
+*.ogg
+*.oga
+tmp/
+temp/
+.idea/
+.vscode/
